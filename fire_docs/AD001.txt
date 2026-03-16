@@ -1,0 +1,42 @@
+The 4 Zone Fire Alarm Control Panel
+
+Mô tả ngắn:
+Mã sản phẩm:	
+Hãng sản xuất:	GST
+Xuất xứ:	Trung quốc
+
+1. General Introduction to the 4 Zone Fire Alarm Control Panel
+1.1 Product Description
+The GST-104A Fire Alarm Control Panel is a 4-channel fire alarm system with 4 outputs for programmable bells/sirens, 1 fire alarm output, and 1 fault output.
+
+It is suitable for protecting small projects that do not require a complex fire alarm system.
+
+1.2 Product Features
+Capable of detecting from 2 to 16 zones, compatible with conventional detectors and manual call points.
+Each detection zone can be configured separately with a maximum of 15 conventional detectors.
+The total number of detectors and manual call points in a zone must not exceed 32.
+4 audio outputs, 1 fire alarm output, and 1 fault output.
+Can report short circuits and open circuits for detection zones, audio outputs, and warning outputs.
+Designed with a backup battery and space for two sealed lead-acid batteries.
+Test and disable functions available. Day/night mode can be set.
+Programmable for manual call point connections, audio mode, audio delay mode, and output delay mode.
+Three access levels can be set via a main switch and internal switch.
+Dedicated repeat panel interface for fire indicators from multiple zones.
+Provides external ports including RESET, SILENCE, EVAC, and forced Night mode.
+2. Technical Specifications
+Operating Voltage: 220VAC, 50-60HZ.
+Backup Battery: 2 batteries, 7Ah/12V.
+Input Current: 0.35 A.
+Fault Reporting: 2A delayed.
+Minimum Voltage: 21.5V.
+Maximum Voltage: 315 mA.
+Maximum Charging Voltage: 27.6V.
+Resistance: 1Ω.
+Normal Current: 0.1A.
+Control panels can be networked together.
+Controls the fire alarm bell output.
+Connects to a secondary display panel for monitoring.
+Can isolate zones, outputs, etc.
+Emergency bell control key.
+3. Authorized Supplier of the 4 Zone Fire Alarm Control Panel - GST
+FISA Vietnam is a leading authorized supplier of fire protection equipment nationwide, including the 4 zone fire alarm control panel. With a young, enthusiastic, and highly skilled team, we are confident in providing our customers with the best experience when using the products and services offered by FISA Vietnam. Come to us to receive many attractive offers and promotions that you cannot miss.

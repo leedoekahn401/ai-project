@@ -1,0 +1,48 @@
+Chungmei Fire Alarm Control Panel 40 channels | CM-P1-40L
+
+Mô tả ngắn:
+Mã sản phẩm:	CM-P1-40L
+Hãng sản xuất:	CHUNGMEI
+Xuất xứ:	Taiwan
+
+1. General Introduction to Chungmei Fire Alarm Control Panel
+1.1 Product Description
+A professional automatic fire alarm system that controls 40 zones.
+The enclosure is made of steel with a thickness of 1.2mm - 2.0mm and is powder-coated.
+It comes with a built-in backup power supply that automatically charges when there is a power outage, helping to extend its lifespan.
+It features dual internal speakers with a power of 92dB.
+Number of channels: 40 channels.
+Input power: DC – 24V.
+Connection: RS232.
+Backup power: Includes backup battery.
+1.2 Product Functions
+Delay Function (Accumulation Function): The alarm will not sound immediately but will be triggered after a delay to ensure that a real fire signal is confirmed. This function helps to minimize false alarms.
+Automatic Signal Transmission Check: Automatically checks the signal transmission lines to ensure that smoke/fire signal transmission is functioning normally. The fire alarm control panel will issue a warning signal if it detects a broken transmission line.
+Available Backup Power: There is a backup battery available in case of a power outage.
+2. Product Features
+2.1 Backup Power Protection Feature
+When the system loses grid power and the voltage of the backup battery drops below 18VDC, the system will automatically disconnect the backup power to extend the battery's lifespan.
+2.2 High Voltage Protection Feature
+The power supply module is equipped with protective devices to prevent the control panel from being damaged due to abnormal high voltage or unstable power supply.
+Additionally, the fire alarm control panel displays excessively high or low voltage levels to alert the user.
+2.3 User-Friendly Design
+All signal circuit boards are designed in a modular format. If any board is damaged due to incorrect voltage connections, only that board needs to be replaced without disassembling other components. This makes repairs and maintenance easier.
+The external control panel is made of high-quality heat-resistant plastic with a user-friendly, modern design that is easy to use. Users can easily clean any notes on the panel surface.
+2.4 Quality Control of Equipment
+All components of the control panel and the entire Chungmei system are certified by CE and CNS (Taiwan quality standards). All products undergo strict testing before shipment and are guaranteed for quality throughout their usage.
+
+3. Technical Specifications
+Product Code: CM-P1-40L.
+Manufacturer: Chungmei.
+Origin: Asia.
+Dimensions: Height 580mm, Width 480mm, Diameter 180mm.
+Main Power: 230V AC 50/60Hz.
+Battery Power: 24 V DC.
+EOL Resistance: 10k.
+Main Audio: Siren 85dB.
+Operating Voltage: 24 VDC.
+Charging Current: 26 VDC under 450mA.
+Detector: Unlimited for heat detectors, each circuit can connect up to 20 smoke detectors (standard current for 24VDC detectors under 25µA).
+Material: 1.2mm-2.0mm lightweight steel with powder coating.
+Warranty: 1 year manufacturer warranty.
+FISA Vietnam is currently the leading authorized supplier of fire protection equipment nationwide, including the Chungmei fire alarm control panel. With a young, enthusiastic, and highly skilled team, we are confident in providing customers with the best experience when using the products and services offered by FISA Vietnam. Come to us to receive many attractive offers and promotions that you cannot miss.

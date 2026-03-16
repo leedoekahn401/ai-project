@@ -1,0 +1,34 @@
+ĐẦU BÁO ĐỊA CHỈ CỐ ĐỊNH & GIA TĂNG ATJ-EA
+
+Mô tả ngắn:
+Mã sản phẩm:	ATJ-EA
+Hãng sản xuất:	Hochiki
+Xuất xứ:	Nhật Bản
+
+I. Tổng quan về đầu báo nhiệt địa chỉ cố định & gia tăng ATJ-EA 
+1. Thông số kỹ thuật:
+Mức điện áp vận hành	24 – 41 VDC
+Mức điện áp nghỉ	350µA
+Mức điện áp báo cháy	500µA
+Giao thức truyền tín hiệu	DCP – Giao thức Digital Communication Protocol
+Mức gia tăng	15°F/phút (8,3°C/phút)
+Phạm vi nhiệt theo chuẩn UL	135°F – 190°F (57,2°C – 87,7°C)
+Phạm vi nhiệt tác động	14°F đến 122°F (-10°C đến 50°C)
+Phạm vi hoạt động tối đa theo chuẩn UL	70 feet (~21.4m)
+Độ ẩm tối đa	95% RH trong điều kiện không ngưng tụ
+Màu sắc và chất liệu vỏ	Màu trắng – ABS pha
+Trọng lượng	3,2oz hay 0.9g (4,9oz hay 1.4g gồm cả đế 4”)
+Các loại đế	YBN-NSA-4, HSB-NSA-6, ASB, SCI-B4, SCI-B6, ASBL
+2. Tính năng tiêu chuẩn 
+Thiết kế nhỏ gọn – tổng chiều cao bao gồm đầu báo và đế là 2”
+Cách đặt địa chỉ thiết bị đơn giản và chính xác
+Sử dụng giao thức Digital Communication Protocol (DCP) có khả năng chống nhiễu và tự ngắt để báo động nhanh trong trường hợp xảy ra cháy.
+Mức gia tăng báo cháy là 15°F/phút hay 8,3°C/phút (được đo bởi tủ trung tâm)
+Mức nhiệt báo cháy là 135°F – 190°F hay 57,2°C – 87,7°C (được đo bởi tủ trung tâm)
+Chiều cao tối đa khi lắp đặt là 70 feet (~21,4m)
+3. Nguyên lý hoạt động 
+Thiết bị đầu báo nhiệt cố định gia tăng địa chỉ ATJ-EA hoạt động phụ thuộc hoàn toàn vào nhiệt độ của môi trường, khi nhiệt độ tại khu vực có đầu báo nhiệt tăng lên đến ngưỡng cho phép của thiết bị thì ngay lập tức sẽ thông báo tín hiệu về trung tâm báo cháy.
+Chính vì thế chúng ta hoàn toàn có thể yên tâm nếu nơi bạn sinh sống và làm việc có đầu báo nhiệt thì những đám cháy sẽ luôn được phát hiện sớm và bảo vệ bạn cùng những người thân được an toàn.
+II. Địa chỉ cung cấp, phân phối thiết bị PCCC
+FISA Việt Nam tự hào là nhà phân phối chính hãng các thiết bị PCCC Hochiki ,.. Chúng tôi với bề dày kinh nghiệm cũng như sự có mặt trên thị trường hơn 10 năm, là đơn vị đi đầu trong lĩnh vực thi công, thiết kế, lắp đặt Thiết bị báo cháy Hochiki cũng như dịch vụ cung cấp các sản phẩm PCCC. 
+Chúng tôi mang đến cho quý khách hàng sản phẩm chất lượng, sự uy tín, dịch vụ bảo trì, bảo dưỡng nhanh chóng, đội ngũ kinh doanh, CSKH 24/7
